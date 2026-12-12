@@ -656,6 +656,31 @@
                 "https://www.curseforge.com/minecraft/mc-mods/fibers-guns-pack-for-tacz",
                 "https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero"
             ]
+        },
+        {
+            "id": "zr_clan_void_a_story_fractured__8473",
+            "name": "Clan Void(A Story Fractured)",
+            "version": "1.0.0",
+            "description": "A long time ago there was a server named the clan void that had 5 players, they had diamond armor and tools all enchanted. \r\n\r\nA few hours later, one of them by the name of xXram2dieXx wanted to try a new horror mod he has never experienced before. It was called \"The Broken Script\", he wanted to bring his friends along to experience this horror mod, but something terrible happened when they went into the deep mines of the cave. \r\n\r\nSomething that wasn't in the description of the mod was standing in the distance, xXram2dieXx felt chills down his spine, his friends...taken away by this creature, his name was...Blackout, an entity that written itself into the mod by unknown power and destroyed everything, a few days later... the whole server was corrupted and soon it was gone, I now just a distant memory\r\n\r\nBlackout managed to escape the blocky realm of minecraft and killed xXran2dieXx's real life body, including his 4 friends, now...their currupted within the mod, their soul now being controlled by blackout, but soon...one brave soul resisted it's control and escaped...only to be telaported into what seems to be a endless void with what seems to be heaven lights, blocking the windows and doorways.\r\n\r\nThis was Blckout's Hell now, and this brave soul now has to prove hes worthy of survival",
+            "author": "mcgamer24_61240",
+            "author_id": "1426238717504258048",
+            "game_version": "1.20.1",
+            "zr_version": "26.9",
+            "tags": [
+                "survival"
+            ],
+            "image_url": "https://github.com/Cryo60/zombierool-community-hub/releases/download/zr_clan_void_a_story_fractured__8473/zr_clan_void_a_story_fractured__8473_img.png",
+            "download_url": "https://github.com/Cryo60/zombierool-community-hub/releases/download/zr_clan_void_a_story_fractured__8473/zr_clan_void_a_story_fractured__8473.zip",
+            "sha256": "39bbf06ab8546ff534f825bec24449985797ab0c3ee5ce17296344be2fe19b5a",
+            "timestamp": 1797102641927,
+            "downloads": 0,
+            "reviews": [],
+            "status": "approved",
+            "mods": [
+                "https://www.curseforge.com/minecraft/mc-mods/gonebutnotforgotten-jar",
+                "https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer",
+                "https://www.curseforge.com/minecraft/mc-mods/resourceful-config"
+            ]
         }
     ],
     "config": {

@@ -697,7 +697,16 @@
             "sha256": "deca229767a2b01cbb64746094632f2cafd0e285929ecf7cf7805d893a61cfe2",
             "timestamp": 1797788002514,
             "downloads": 0,
-            "reviews": [],
+            "reviews": [
+                {
+                    "user_id": "minecraft:8ae7f355c8484fba9eca1acc0b31ed02",
+                    "user": "Lpcmoe12",
+                    "stars": 5,
+                    "comment": "",
+                    "date": "2026-12-20",
+                    "platform": "minecraft"
+                }
+            ],
             "status": "approved",
             "mods": [
                 "https://www.curseforge.com/minecraft/mc-mods/create/files/7178761"

@@ -681,6 +681,27 @@
                 "https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer",
                 "https://www.curseforge.com/minecraft/mc-mods/resourceful-config"
             ]
+        },
+        {
+            "id": "zr_tranzit__not_finished__7376",
+            "name": "Tranzit (not finished)",
+            "version": "0.1",
+            "description": "this is a recreation of the popular black ops 2 zombie map, Tranzit, the bus is working but glitchy and all buildable part are makable. I used the thunder gun to replace the jet gun and you can open pack a punch by placing your turbine at the same place as the offical map. this is the first version of the map im still working on it to add more detail. if you have any issue please leave a comment so i can fix it.",
+            "author": "hellpy1269",
+            "author_id": "1282756075308847194",
+            "game_version": "1.20.1",
+            "zr_version": "26.9",
+            "tags": [],
+            "image_url": "https://github.com/Cryo60/zombierool-community-hub/releases/download/zr_tranzit__not_finished__7376/zr_tranzit__not_finished__7376_img.png",
+            "download_url": "https://github.com/Cryo60/zombierool-community-hub/releases/download/zr_tranzit__not_finished__7376/zr_tranzit__not_finished__7376.zip",
+            "sha256": "deca229767a2b01cbb64746094632f2cafd0e285929ecf7cf7805d893a61cfe2",
+            "timestamp": 1797788002514,
+            "downloads": 0,
+            "reviews": [],
+            "status": "approved",
+            "mods": [
+                "https://www.curseforge.com/minecraft/mc-mods/create/files/7178761"
+            ]
         }
     ],
     "config": {

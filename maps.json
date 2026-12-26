@@ -8,11 +8,11 @@
             "author": "alix0501",
             "author_id": "1513971530827038793",
             "game_version": "1.20.1",
-            "zr_version": "1.6.0",
+            "zr_version": "26.9.2",
             "tags": [],
             "image_url": "https://github.com/Cryo60/zombierool-community-hub/releases/download/zr_ethereal_palace_2129/zr_ethereal_palace_2129_img.png",
             "download_url": "https://github.com/Cryo60/zombierool-community-hub/releases/download/zr_ethereal_palace_2129/zr_ethereal_palace_2129.zip",
-            "sha256": "4f8f474eb29057d2491fe7e05e5d9707beff6626d2001e9d0cdeb94976cc5804",
+            "sha256": "72890cb6325418fb2d47b09b6620db21a857beba83309e9cf452d1829c9a4f50",
             "reviews": [
                 {
                     "user_id": "1014474341909528637",
@@ -45,7 +45,8 @@
                     "platform": "minecraft"
                 }
             ],
-            "downloads": 171
+            "downloads": 171,
+            "status": "approved"
         },
         {
             "id": "zr_one_window_challenge_9159",
